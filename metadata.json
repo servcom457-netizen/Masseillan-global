@@ -1,0 +1,6 @@
+{
+  "name": "MASSEILLAN GLOBAL",
+  "description": "Plateforme numérique moderne destinée à Haïti et au marché international : services numériques, formations, produits et accompagnement technologique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
